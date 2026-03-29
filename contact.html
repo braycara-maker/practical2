@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакти</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Контакти</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="about.html">Про галерею</a></li>
+        <li><a href="contact.html">Контакти</a></li>
+    </ul>
+</nav>
+
+<main>
+
+<form action="#" method="post">
+
+    <label for="name">Ім'я:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email">
+
+    <p>Інтереси:</p>
+    <input type="checkbox" id="photo" name="interest" value="photo">
+    <label for="photo">Фотографія</label>
+
+    <input type="checkbox" id="design" name="interest" value="design">
+    <label for="design">Дизайн</label>
+
+    <p>Рівень:</p>
+    <input type="radio" name="level" value="beginner" checked> Початковий
+    <input type="radio" name="level" value="advanced"> Просунутий
+
+    <label for="topic">Тема:</label>
+    <select id="topic" name="topic">
+        <option value="question">Питання</option>
+        <option value="feedback">Відгук</option>
+    </select>
+
+    <label for="message">Повідомлення:</label>
+    <textarea id="message" name="message"></textarea>
+
+    <button type="submit">Надіслати</button>
+
+</form>
+
+</main>
+
+<footer>
+    <p>© 2026 Фото галерея</p>
+</footer>
+
+</body>
+</html>
